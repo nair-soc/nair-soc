@@ -1,5 +1,3 @@
-# Sreejith Nair
-
 Security Operations | Cloud Security | Detection Engineering
 
 SOC analyst working across threat detection, incident response, endpoint security and cloud environments.
